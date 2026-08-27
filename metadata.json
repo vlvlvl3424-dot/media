@@ -1,0 +1,7 @@
+{
+  "name": "초코핑크 미디어 시청 기록표",
+  "description": "파스텔 핑크와 초콜릿 테마의 달콤한 미디어 시청 기록 및 캘린더/주간 뷰 다이어리",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+

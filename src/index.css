@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #FFF5F8 0%, #FFE3EC 50%, #FFD6E5 100%);
+  color: #2B1309;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  min-height: 100vh;
+}
+
+.choco-drip-header {
+  background: linear-gradient(135deg, #2B1309 0%, #421D12 100%);
+  position: relative;
+  z-index: 20;
+  border-bottom: 2px solid rgba(255, 182, 193, 0.3);
+  box-shadow: 0 10px 30px rgba(43, 19, 9, 0.25);
+}
+
+.choco-drip-header::after {
+  content: '';
+  position: absolute;
+  bottom: -40px;
+  left: 0;
+  width: 100%;
+  height: 40px;
+  background-image: radial-gradient(circle at 14px 0, #421D12 15px, transparent 16px);
+  background-size: 32px 40px;
+  background-repeat: repeat-x;
+  filter: drop-shadow(0 8px 12px rgba(43, 19, 9, 0.3));
+  animation: dripMove 4s ease-in-out infinite alternate;
+}
+
+@keyframes dripMove {
+  from { transform: translateY(0); }
+  to { transform: translateY(5px); }
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.75);
+  border: 1px solid rgba(255, 182, 193, 0.6);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 10px 30px rgba(255, 182, 193, 0.2), 0 4px 6px rgba(43, 19, 9, 0.05);
+}
+
+.category-pill {
+  border: 1.5px solid #421D12;
+  border-radius: 999px;
+  padding: 4px 14px;
+  font-size: 11px;
+  font-weight: 700;
+  transition: all 0.2s ease;
+  background: rgba(255, 255, 255, 0.9);
+  color: #421D12;
+}
+
+.active-category {
+  background: linear-gradient(135deg, #421D12 0%, #2B1309 100%);
+  color: #FFD1DC;
+  border-color: #FFB6C1;
+  box-shadow: 0 4px 12px rgba(66, 29, 18, 0.3);
+}
+
+/* Custom scrollbar for fancy chocolate theme */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(255, 192, 203, 0.25);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb {
+  background: #B07D70;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #421D12;
+}
+
+
